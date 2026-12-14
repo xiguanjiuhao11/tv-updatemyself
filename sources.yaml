@@ -47,6 +47,7 @@ pools:
     - { name: Guovin-iptv,  kind: live, tier: 1, url: "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u" }
     - { name: suxuang-iptv, kind: live, tier: 1, url: "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u" }
     - { name: vbskycn-iptv4, kind: live, tier: 1, url: "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u" }
+    - { name:  IPTV 默认源, kind: live, tier: 1, url: " https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u" }
 
   bench:
     # ---- 点播候补（待家宽/CI 复测或等待顶替空缺）----
@@ -67,6 +68,10 @@ pools:
     - { name: vbskycn-iptv6, kind: live, tier: 2, url: "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.m3u", note: "IPv6 环境" }
     - { name: vbskycn-txt,   kind: live, tier: 2, url: "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt" }
     - { name: iptv-org-cn,   kind: live, tier: 2, url: "https://iptv-org.github.io/iptv/countries/cn.m3u", note: "海外补充" }
+    - { name: 游魂直播源,   kind: live, tier: 2, url: "https://www.iyouhun.com/tv/zb" }
+    - { name: IPTV IPv4,   kind: live, tier: 2, url: " https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u" }
+    - { name: myIPTV IPv4,   kind: live, tier: 2, url: "  https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u" }
+    
 
 policy:
   demote_fail: 2          # 现役连续失败 N 天 → 降为候补
