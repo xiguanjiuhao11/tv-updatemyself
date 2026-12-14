@@ -27,6 +27,7 @@
 | 池 | 源 | 类型 | 连续失败 | 连续成功 | 最近成功 | 备注 |
 |---|---|---|---|---|---|---|
 | active | Guovin-iptv | live | 0 | 76 | 2026-12-14 | {'channels': 610, 'error': None} |
+| active | IPTV 默认源 | live | 0 | 1 | 2026-12-14 | {'channels': 610, 'error': None} |
 | active | OK影视-wv | vod | 0 | 43 | 2026-12-14 | {'site_total': 15, 'site_ok': None, 'error': None} |
 | active | suxuang-iptv | live | 0 | 76 | 2026-12-14 | {'channels': 1161, 'error': None} |
 | active | vbskycn-iptv4 | live | 0 | 76 | 2026-12-14 | {'channels': 325, 'error': None} |
@@ -43,10 +44,13 @@
 | attic | 肥猫 | vod | 74 | 0 | 从未 | UnicodeEncodeError |
 | attic | 肥猫系-fmys | vod | 76 | 0 | 从未 | HTTPError |
 | attic | 荷城茶秀 | vod | 74 | 0 | 从未 | UnicodeEncodeError |
+| bench | IPTV IPv4 | live | 0 | 1 | 2026-12-14 | {'channels': 211, 'error': None} |
 | bench | OK影视-box | vod | 76 | 0 | 从未 | parse:JSONDecodeError |
 | bench | OK影视-fun | vod | 76 | 0 | 从未 | alive_ratio=0.17 |
 | bench | OK影视-jsm | vod | 76 | 0 | 从未 | alive_ratio=0.00 |
 | bench | iptv-org-cn | live | 0 | 76 | 2026-12-14 | {'channels': 164, 'error': None} |
+| bench | myIPTV IPv4 | live | 0 | 1 | 2026-12-14 | {'channels': 1161, 'error': None} |
 | bench | szyyds-x | vod | 76 | 0 | 从未 | alive_ratio=0.17 |
 | bench | vbskycn-txt | live | 0 | 76 | 2026-12-14 | {'channels': 324, 'error': None} |
 | bench | 俊佬-top98 | vod | 54 | 0 | 2026-10-21 | jar_unreachable_or_empty |
+| bench | 游魂直播源 | live | 0 | 1 | 2026-12-14 | {'channels': 1273, 'error': None} |
