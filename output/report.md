@@ -32,6 +32,7 @@
 | active | iyouhun | live | 0 | 1 | 2026-12-15 | {'channels': 1273, 'error': None} |
 | active | suxuang-iptv | live | 0 | 77 | 2026-12-15 | {'channels': 1161, 'error': None} |
 | active | vbskycn-iptv4 | live | 0 | 77 | 2026-12-15 | {'channels': 330, 'error': None} |
+| active | yyyr-otz | live | 0 | 1 | 2026-12-15 | {'channels': 82, 'error': None} |
 | active | ztha-GYCK | vod | 0 | 77 | 2026-12-15 | {'site_total': 48, 'site_ok': None, 'error': None} |
 | active | 游魂直播源 | live | 0 | 2 | 2026-12-15 | {'channels': 1273, 'error': None} |
 | attic | hgyx | vod | 77 | 0 | 从未 | parse:JSONDecodeError |
