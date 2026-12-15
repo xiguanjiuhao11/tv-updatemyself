@@ -44,6 +44,7 @@ pools:
     - { name: 俊佬-top98,   kind: vod, tier: 1, url: "http://home.jundie.top:81/top98.json" }
     - { name: szyyds-x,     kind: vod, tier: 1, url: "https://szyyds.cn/tv/x.json" }
     # ---- 直播（m3u/txt）----
+     - { name: yyyr-otz,   kind: live, tier: 1, url: "https://raw.githubusercontent.com/yyyr-otz/iptv-api/refs/heads/master/output/ipv4/result.m3u" }
     - { name: iyouhun,   kind: live, tier: 1, url: "https://www.iyouhun.com/tv/zb" }
     - { name: Guovin-iptv,  kind: live, tier: 1, url: "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u" }
     - { name: suxuang-iptv, kind: live, tier: 1, url: "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u" }
@@ -70,19 +71,18 @@ pools:
     - { name: iptv-org-cn,   kind: live, tier: 2, url: "https://iptv-org.github.io/iptv/countries/cn.m3u", note: "海外补充" }
     - { name: IPTV IPv4,   kind: live, tier: 2, url: " https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u" }
     - { name: myIPTV IPv4,   kind: live, tier: 2, url: "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u" }
-    - { name: yyyr-otz-央卫视,   kind: live, tier: 2, url: "https://raw.githubusercontent.com/yyyr-otz/iptv-api/refs/heads/master/output/ipv4/result.m3u" }
-
+  
 policy:
   demote_fail: 2          # 现役连续失败 N 天 → 降为候补
   dead_fail: 5            # 候补连续失败 N 天 → 移入 attic（永不自动回池）
   promote_ok: 2           # 候补连续成功 N 天 → 晋升现役（当现役有空缺时）
   target_active_vod: 6    # 现役点播源目标数量
-  target_active_live: 3   # 现役直播源目标数量
+  target_active_live: 4   # 现役直播源目标数量
   probe_sites_per_source: 6   # 每个点播源抽查的站点数
   probe_timeout: 15
 
 aggregation:            # 产物合成策略（少而精）
   max_sites: 60                 # 点播站点总数上限，按质量分排序截断
-  live_lines_per_channel: 3     # 直播同名频道最多保留线路数
+  live_lines_per_channel: 10    # 直播同名频道最多保留线路数
   live_max_per_group: 50        # 直播每组频道数上限
   source_blacklist_keywords: ["接码", "外挂", "推广", "广告"]
