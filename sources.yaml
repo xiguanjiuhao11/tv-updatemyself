@@ -71,8 +71,8 @@ pools:
     - { name: vbskycn-txt,   kind: live, tier: 2, url: "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt" }
     - { name: iptv-org-cn,   kind: live, tier: 2, url: "https://iptv-org.github.io/iptv/countries/cn.m3u", note: "海外补充" }
     - { name: IPTV IPv4,   kind: live, tier: 2, url: " https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u" }
-  
-  
+    - { name: FreeTV,   kind: live, tier: 2, url: "https://freetv.us.ci/live.m3u" }
+    - { name: yyyr-央卫视,   kind: live, tier: 2, url: "https://raw.githubusercontent.com/yyyr-otz/iptv-api/refs/heads/master/output/ipv4/result.m3u" }
 policy:
   demote_fail: 2          # 现役连续失败 N 天 → 降为候补
   dead_fail: 5            # 候补连续失败 N 天 → 移入 attic（永不自动回池）
