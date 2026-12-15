@@ -53,4 +53,5 @@
 | bench | myIPTV IPv4 | live | 0 | 2 | 2026-12-15 | {'channels': 1161, 'error': None} |
 | bench | szyyds-x | vod | 77 | 0 | 从未 | alive_ratio=0.17 |
 | bench | vbskycn-txt | live | 0 | 77 | 2026-12-15 | {'channels': 329, 'error': None} |
+| bench | yyyr-otz-央卫视 | live | 0 | 1 | 2026-12-15 | {'channels': 79, 'error': None} |
 | bench | 俊佬-top98 | vod | 55 | 0 | 2026-10-21 | jar_unreachable_or_empty |
