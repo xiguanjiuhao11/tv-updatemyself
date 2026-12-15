@@ -44,8 +44,7 @@ pools:
     - { name: 俊佬-top98,   kind: vod, tier: 1, url: "http://home.jundie.top:81/top98.json" }
     - { name: szyyds-x,     kind: vod, tier: 1, url: "https://szyyds.cn/tv/x.json" }
     # ---- 直播（m3u/txt）----
-    
-    - { name: 游魂直播源,   kind: live, tier: 1, url: "https://www.iyouhun.com/tv/zb" }
+     - { name: yyyr-otz-央卫视,   kind: live, tier: 1, url: "https://raw.githubusercontent.com/yyyr-otz/iptv-api/refs/heads/master/output/ipv4/result.m3u" }
     - { name: Guovin-iptv,  kind: live, tier: 1, url: "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u" }
     - { name: suxuang-iptv, kind: live, tier: 1, url: "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u" }
     - { name: vbskycn-iptv4, kind: live, tier: 1, url: "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u" }
@@ -71,7 +70,7 @@ pools:
     - { name: iptv-org-cn,   kind: live, tier: 2, url: "https://iptv-org.github.io/iptv/countries/cn.m3u", note: "海外补充" }
     - { name: IPTV IPv4,   kind: live, tier: 2, url: " https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u" }
     - { name: myIPTV IPv4,   kind: live, tier: 2, url: "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u" }
-     - { name: yyyr-otz-央卫视,   kind: live, tier: 2, url: "https://raw.githubusercontent.com/yyyr-otz/iptv-api/refs/heads/master/output/ipv4/result.m3u" }
+    
 
 policy:
   demote_fail: 2          # 现役连续失败 N 天 → 降为候补
