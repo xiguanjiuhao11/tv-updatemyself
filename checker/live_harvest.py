@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 OUT = sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else 'output'
 UA_TV = "okhttp/4.10.0"
-PER_CHANNEL_KEEP = 3      # 每频道最多保留 N 条不同地址（备选线路）
+PER_CHANNEL_KEEP = 5      # 每频道最多保留 N 条不同地址（备选线路）
 PROBE_TIMEOUT = 6
 
 # 上游清单：社区每日自动更新的聚合源（GitHub 走 jsDelivr gh 通道保证 CI 可达）
