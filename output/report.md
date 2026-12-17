@@ -32,11 +32,11 @@
 | active | iyouhun | live | 0 | 1 | 2026-12-15 | {'channels': 1273, 'error': None} |
 | active | myIPTV IPv4 | live | 0 | 4 | 2026-12-17 | {'channels': 1161, 'error': None} |
 | active | suxuang-iptv | live | 0 | 79 | 2026-12-17 | {'channels': 1161, 'error': None} |
-| active | vbskycn-iptv4 | live | 0 | 79 | 2026-12-17 | {'channels': 331, 'error': None} |
+| active | vbskycn-iptv4 | live | 0 | 79 | 2026-12-17 | {'channels': 330, 'error': None} |
 | active | yyyr-otz | live | 0 | 1 | 2026-12-15 | {'channels': 82, 'error': None} |
 | active | ztha-GYCK | vod | 0 | 79 | 2026-12-17 | {'site_total': 48, 'site_ok': None, 'error': None} |
 | active | 游魂直播源 | live | 0 | 4 | 2026-12-17 | {'channels': 1280, 'error': None} |
-| active | 潇潇雨萌 | live | 0 | 2 | 2026-12-17 | {'channels': 2561, 'error': None} |
+| active | 潇潇雨萌 | live | 0 | 2 | 2026-12-17 | {'channels': 2541, 'error': None} |
 | attic | hgyx | vod | 79 | 0 | 从未 | URLError |
 | attic | liucn-m | vod | 79 | 0 | 从未 | parse:JSONDecodeError |
 | attic | meowtv | vod | 79 | 0 | 从未 | URLError |
@@ -52,12 +52,12 @@
 | bench | FreeTV | live | 0 | 3 | 2026-12-17 | {'channels': 113, 'error': None} |
 | bench | IPTV IPv4 | live | 0 | 4 | 2026-12-17 | {'channels': 211, 'error': None} |
 | bench | OK影视-box | vod | 79 | 0 | 从未 | alive_ratio=0.00 |
-| bench | OK影视-fun | vod | 79 | 0 | 从未 | parse:JSONDecodeError |
+| bench | OK影视-fun | vod | 79 | 0 | 从未 | alive_ratio=0.17 |
 | bench | OK影视-jsm | vod | 79 | 0 | 从未 | alive_ratio=0.00 |
 | bench | OK影视-wv | vod | 2 | 0 | 2026-12-15 | jar_unreachable_or_empty |
 | bench | iptv-org-cn | live | 0 | 79 | 2026-12-17 | {'channels': 164, 'error': None} |
 | bench | szyyds-x | vod | 79 | 0 | 从未 | alive_ratio=0.17 |
-| bench | vbskycn-txt | live | 0 | 79 | 2026-12-17 | {'channels': 330, 'error': None} |
+| bench | vbskycn-txt | live | 0 | 79 | 2026-12-17 | {'channels': 329, 'error': None} |
 | bench | yyyr-otz-央卫视 | live | 0 | 1 | 2026-12-15 | {'channels': 82, 'error': None} |
-| bench | yyyr-央卫视 | live | 0 | 3 | 2026-12-17 | {'channels': 80, 'error': None} |
+| bench | yyyr-央卫视 | live | 0 | 3 | 2026-12-17 | {'channels': 81, 'error': None} |
 | bench | 俊佬-top98 | vod | 57 | 0 | 2026-10-21 | jar_unreachable_or_empty |
