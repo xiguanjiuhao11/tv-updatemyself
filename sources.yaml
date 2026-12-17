@@ -84,6 +84,6 @@ policy:
 
 aggregation:            # 产物合成策略（少而精）
   max_sites: 60                 # 点播站点总数上限，按质量分排序截断
-  live_lines_per_channel: 3  # 直播同名频道最多保留线路数
+  live_lines_per_channel: 5  # 直播同名频道最多保留线路数
   live_max_per_group: 50        # 直播每组频道数上限
   source_blacklist_keywords: ["接码", "外挂", "推广", "广告"]
