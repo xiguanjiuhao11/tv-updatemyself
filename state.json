@@ -6,7 +6,7 @@
   "ok_streak": 0,
   "last_ok": null,
   "last_probe": "2026-12-21",
-  "latency_ms": 60,
+  "latency_ms": 132,
   "last_detail": "alive_ratio=0.00"
  },
  "OK影视-fun": {
@@ -16,7 +16,7 @@
   "ok_streak": 0,
   "last_ok": null,
   "last_probe": "2026-12-21",
-  "latency_ms": 69,
+  "latency_ms": 133,
   "last_detail": "alive_ratio=0.17"
  },
  "OK影视-jsm": {
@@ -26,7 +26,7 @@
   "ok_streak": 0,
   "last_ok": null,
   "last_probe": "2026-12-21",
-  "latency_ms": 69,
+  "latency_ms": 123,
   "last_detail": "alive_ratio=0.00"
  },
  "OK影视-wv": {
@@ -36,7 +36,7 @@
   "ok_streak": 0,
   "last_ok": "2026-12-15",
   "last_probe": "2026-12-21",
-  "latency_ms": 83,
+  "latency_ms": 117,
   "last_detail": "jar_unreachable_or_empty"
  },
  "俊佬-top98": {
@@ -46,7 +46,7 @@
   "ok_streak": 0,
   "last_ok": "2026-10-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 977,
+  "latency_ms": 981,
   "last_detail": "jar_unreachable_or_empty"
  },
  "szyyds-x": {
@@ -56,7 +56,7 @@
   "ok_streak": 0,
   "last_ok": null,
   "last_probe": "2026-12-21",
-  "latency_ms": 1498,
+  "latency_ms": 2788,
   "last_detail": "alive_ratio=0.17"
  },
  "Guovin-iptv": {
@@ -66,7 +66,7 @@
   "ok_streak": 83,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 45,
+  "latency_ms": 40,
   "last_detail": {
    "channels": 610,
    "error": null
@@ -79,7 +79,7 @@
   "ok_streak": 83,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 32,
+  "latency_ms": 92,
   "last_detail": {
    "channels": 1161,
    "error": null
@@ -92,9 +92,9 @@
   "ok_streak": 83,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 43,
+  "latency_ms": 87,
   "last_detail": {
-   "channels": 330,
+   "channels": 310,
    "error": null
   }
  },
@@ -135,7 +135,7 @@
   "ok_streak": 0,
   "last_ok": null,
   "last_probe": "2026-12-21",
-  "latency_ms": 305,
+  "latency_ms": 367,
   "last_detail": "parse:JSONDecodeError"
  },
  "xhztv-4k": {
@@ -145,7 +145,7 @@
   "ok_streak": 0,
   "last_ok": null,
   "last_probe": "2026-12-21",
-  "latency_ms": 209,
+  "latency_ms": 159,
   "last_detail": "parse:JSONDecodeError"
  },
  "liucn-m": {
@@ -155,7 +155,7 @@
   "ok_streak": 0,
   "last_ok": null,
   "last_probe": "2026-12-21",
-  "latency_ms": 320,
+  "latency_ms": 282,
   "last_detail": "parse:JSONDecodeError"
  },
  "ztha-GYCK": {
@@ -165,7 +165,7 @@
   "ok_streak": 83,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 1726,
+  "latency_ms": 1318,
   "last_detail": {
    "site_total": 48,
    "site_ok": null,
@@ -179,7 +179,7 @@
   "ok_streak": 0,
   "last_ok": null,
   "last_probe": "2026-12-21",
-  "latency_ms": 22,
+  "latency_ms": 133,
   "last_detail": "too_few_channels"
  },
  "vbskycn-txt": {
@@ -189,9 +189,9 @@
   "ok_streak": 83,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 66,
+  "latency_ms": 135,
   "last_detail": {
-   "channels": 329,
+   "channels": 309,
    "error": null
   }
  },
@@ -202,7 +202,7 @@
   "ok_streak": 83,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 117,
+  "latency_ms": 104,
   "last_detail": {
    "channels": 164,
    "error": null
@@ -396,7 +396,7 @@
     "ext": "https://www.xb6v.com/"
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 1390
+   "latency_ms": 1252
   },
   "🦉咕咕┃动漫": {
    "pool": "active",
@@ -510,7 +510,7 @@
     "ext": "https://cdn.jsdelivr.net/npm/wkc0001-tvbox@latest/drpy/huya.js"
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 24
+   "latency_ms": 541
   },
   "🐟斗鱼┃直播": {
    "pool": "active",
@@ -523,7 +523,7 @@
     "ext": "https://cdn.jsdelivr.net/npm/wkc0001-tvbox@latest/drpy/douyu.js"
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 181
+   "latency_ms": 471
   },
   "🅱哔哔演唱会┃弹幕": {
    "pool": "active",
@@ -549,7 +549,7 @@
     "ext": "https://cdn.jsdelivr.net/npm/wkc0001-tvbox@latest/drpy/tuxiaobei.js"
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 163
+   "latency_ms": 638
   },
   "📚少儿┃教育": {
    "pool": "active",
@@ -614,7 +614,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 307
+   "latency_ms": 184
   },
   "影视 | 建安": {
    "pool": "attic",
@@ -640,7 +640,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 300
+   "latency_ms": 732
   },
   "火速 | 采集": {
    "pool": "active",
@@ -705,7 +705,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 202
+   "latency_ms": 88
   },
   "红牛资源(切)": {
    "pool": "active",
@@ -718,7 +718,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 186
+   "latency_ms": 115
   },
   "乐播 | 采集": {
    "pool": "active",
@@ -744,7 +744,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 853
+   "latency_ms": 862
   },
   "滴滴 | 采集": {
    "pool": "active",
@@ -770,7 +770,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 69
+   "latency_ms": 106
   },
   "非凡 | 采集": {
    "pool": "active",
@@ -783,7 +783,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 1144
+   "latency_ms": 1072
   },
   "大地 | 采集": {
    "pool": "active",
@@ -822,7 +822,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 301
+   "latency_ms": 246
   },
   "辣椒 | 采集": {
    "pool": "active",
@@ -848,7 +848,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 586
+   "latency_ms": 451
   },
   "百度": {
    "pool": "active",
@@ -861,7 +861,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 253
+   "latency_ms": 197
   },
   "量子 | 采集": {
    "pool": "active",
@@ -887,7 +887,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 1187
+   "latency_ms": 698
   },
   "金鹰 | 采集": {
    "pool": "active",
@@ -900,7 +900,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 136
+   "latency_ms": 134
   },
   "茅台 | 采集": {
    "pool": "attic",
@@ -939,7 +939,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 374
+   "latency_ms": 255
   },
   "最大 | 采集": {
    "pool": "bench",
@@ -952,7 +952,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 288
+   "latency_ms": 189
   },
   "魔都 | 采集": {
    "pool": "active",
@@ -965,7 +965,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 823
+   "latency_ms": 442
   },
   "飘零 | 采集": {
    "pool": "attic",
@@ -990,7 +990,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 918
+   "latency_ms": 430
   },
   "爱奇艺 | 采集": {
    "pool": "active",
@@ -1003,7 +1003,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 1293
+   "latency_ms": 974
   },
   "虎牙 | 采集": {
    "pool": "active",
@@ -1016,7 +1016,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 647
+   "latency_ms": 339
   },
   "鸭鸭 | 采集": {
    "pool": "active",
@@ -1029,7 +1029,7 @@
     "ext": null
    },
    "last_probe": "2026-12-21",
-   "latency_ms": 355
+   "latency_ms": 231
   }
  },
  "肥猫": {
@@ -1102,9 +1102,9 @@
   "ok_streak": 8,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 3742,
+  "latency_ms": 15370,
   "last_detail": {
-   "channels": 1280,
+   "channels": 1283,
    "error": null
   }
  },
@@ -1115,7 +1115,7 @@
   "ok_streak": 8,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 23,
+  "latency_ms": 76,
   "last_detail": {
    "channels": 211,
    "error": null
@@ -1128,7 +1128,7 @@
   "ok_streak": 8,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 62,
+  "latency_ms": 108,
   "last_detail": {
    "channels": 1161,
    "error": null
@@ -1180,7 +1180,7 @@
   "ok_streak": 7,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 195,
+  "latency_ms": 310,
   "last_detail": {
    "channels": 126,
    "error": null
@@ -1193,9 +1193,9 @@
   "ok_streak": 7,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 69,
+  "latency_ms": 130,
   "last_detail": {
-   "channels": 79,
+   "channels": 81,
    "error": null
   }
  },
@@ -1206,7 +1206,7 @@
   "ok_streak": 6,
   "last_ok": "2026-12-21",
   "last_probe": "2026-12-21",
-  "latency_ms": 926,
+  "latency_ms": 655,
   "last_detail": {
    "channels": 2870,
    "error": null
