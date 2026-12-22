@@ -32,11 +32,11 @@
 | active | iyouhun | live | 0 | 1 | 2026-12-15 | {'channels': 1273, 'error': None} |
 | active | myIPTV IPv4 | live | 0 | 9 | 2026-12-22 | {'channels': 1161, 'error': None} |
 | active | suxuang-iptv | live | 0 | 84 | 2026-12-22 | {'channels': 1161, 'error': None} |
-| active | vbskycn-iptv4 | live | 0 | 84 | 2026-12-22 | {'channels': 319, 'error': None} |
+| active | vbskycn-iptv4 | live | 0 | 84 | 2026-12-22 | {'channels': 322, 'error': None} |
 | active | yyyr-otz | live | 0 | 1 | 2026-12-15 | {'channels': 82, 'error': None} |
 | active | ztha-GYCK | vod | 0 | 84 | 2026-12-22 | {'site_total': 48, 'site_ok': None, 'error': None} |
-| active | 游魂直播源 | live | 0 | 9 | 2026-12-22 | {'channels': 1283, 'error': None} |
-| active | 潇潇雨萌 | live | 0 | 7 | 2026-12-22 | {'channels': 2812, 'error': None} |
+| active | 游魂直播源 | live | 0 | 9 | 2026-12-22 | {'channels': 1280, 'error': None} |
+| active | 潇潇雨萌 | live | 0 | 7 | 2026-12-22 | {'channels': 2815, 'error': None} |
 | attic | hgyx | vod | 84 | 0 | 从未 | parse:JSONDecodeError |
 | attic | liucn-m | vod | 84 | 0 | 从未 | parse:JSONDecodeError |
 | attic | meowtv | vod | 84 | 0 | 从未 | URLError |
@@ -57,7 +57,7 @@
 | bench | OK影视-wv | vod | 7 | 0 | 2026-12-15 | jar_unreachable_or_empty |
 | bench | iptv-org-cn | live | 0 | 84 | 2026-12-22 | {'channels': 164, 'error': None} |
 | bench | szyyds-x | vod | 84 | 0 | 从未 | alive_ratio=0.17 |
-| bench | vbskycn-txt | live | 0 | 84 | 2026-12-22 | {'channels': 318, 'error': None} |
+| bench | vbskycn-txt | live | 0 | 84 | 2026-12-22 | {'channels': 321, 'error': None} |
 | bench | yyyr-otz-央卫视 | live | 0 | 1 | 2026-12-15 | {'channels': 82, 'error': None} |
-| bench | yyyr-央卫视 | live | 0 | 8 | 2026-12-22 | {'channels': 78, 'error': None} |
+| bench | yyyr-央卫视 | live | 0 | 8 | 2026-12-22 | {'channels': 79, 'error': None} |
 | bench | 俊佬-top98 | vod | 62 | 0 | 2026-10-21 | jar_unreachable_or_empty |
