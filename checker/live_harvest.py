@@ -18,7 +18,7 @@ UPSTREAMS = [
     {"name": "Guovin-iptv",   "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv@gd/output/result.m3u",        "kind": "m3u"},
     {"name": "vbskycn-iptv4", "url": "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u",        "kind": "m3u"},
     {"name": "suxuang-iptv",  "url": "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u",            "kind": "m3u"},
-    {"name": "joevess-IPTV",  "url": "https://cdn.jsdelivr.net/gh/joevess/IPTV@main/iptv.m3u",              "kind": "m3u"},
+    {"name": "游魂",  "url": "https://www.iyouhun.com/tv/zb",              "kind": "m3u"},
     {"name": "iptv-org-cn",   "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",                     "kind": "m3u"},
     {"name": "Kimentanm",     "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/iptv.m3u",       "kind": "m3u"},
     {"name": "YanG-Gather",   "url": "https://cdn.jsdelivr.net/gh/YanG-1989/m3u@main/Gather.m3u",            "kind": "m3u"},
