@@ -1,63 +1,63 @@
-# 源健康报告 · 2026-12-25
+# 源健康报告 · 2026-12-26
 
 现役点播源：['ztha-GYCK']
 本次启用站点合成来源：['模板:王二小模板']
 
 ## 本轮变动
 
-- ⬇️ 降级 OK影视-box（连续失败 87 天）
-- ⬇️ 降级 OK影视-fun（连续失败 87 天）
-- ⬇️ 降级 OK影视-jsm（连续失败 87 天）
-- ⬇️ 降级 OK影视-wv（连续失败 10 天）
-- ⬇️ 降级 俊佬-top98（连续失败 65 天）
-- ⬇️ 降级 szyyds-x（连续失败 87 天）
-- ⚰️ 移出 巧技-qiaoji8（连续失败 87 天，进入 attic）
-- ⚰️ 移出 肥猫系-fmys（连续失败 87 天，进入 attic）
-- ⚰️ 移出 meowtv（连续失败 87 天，进入 attic）
-- ⚰️ 移出 hgyx（连续失败 87 天，进入 attic）
-- ⚰️ 移出 xhztv-4k（连续失败 87 天，进入 attic）
-- ⚰️ 移出 liucn-m（连续失败 87 天，进入 attic）
-- ⚰️ 移出 vbskycn-iptv6（连续失败 87 天，进入 attic）
-- ⚰️ 移出 肥猫（连续失败 85 天，进入 attic）
-- ⚰️ 移出 荷城茶秀（连续失败 85 天，进入 attic）
-- ⚰️ 移出 神器（连续失败 85 天，进入 attic）
-- ⚰️ 移出 云星日记（连续失败 85 天，进入 attic）
-- ⚰️ 移出 俊佬-xh（连续失败 85 天，进入 attic）
-- ⬆️ 晋升 ztha-GYCK（候补连续成功 87 天）
+- ⬇️ 降级 OK影视-box（连续失败 88 天）
+- ⬇️ 降级 OK影视-fun（连续失败 88 天）
+- ⬇️ 降级 OK影视-jsm（连续失败 88 天）
+- ⬇️ 降级 OK影视-wv（连续失败 11 天）
+- ⬇️ 降级 俊佬-top98（连续失败 66 天）
+- ⬇️ 降级 szyyds-x（连续失败 88 天）
+- ⚰️ 移出 巧技-qiaoji8（连续失败 88 天，进入 attic）
+- ⚰️ 移出 肥猫系-fmys（连续失败 88 天，进入 attic）
+- ⚰️ 移出 meowtv（连续失败 88 天，进入 attic）
+- ⚰️ 移出 hgyx（连续失败 88 天，进入 attic）
+- ⚰️ 移出 xhztv-4k（连续失败 88 天，进入 attic）
+- ⚰️ 移出 liucn-m（连续失败 88 天，进入 attic）
+- ⚰️ 移出 vbskycn-iptv6（连续失败 88 天，进入 attic）
+- ⚰️ 移出 肥猫（连续失败 86 天，进入 attic）
+- ⚰️ 移出 荷城茶秀（连续失败 86 天，进入 attic）
+- ⚰️ 移出 神器（连续失败 86 天，进入 attic）
+- ⚰️ 移出 云星日记（连续失败 86 天，进入 attic）
+- ⚰️ 移出 俊佬-xh（连续失败 86 天，进入 attic）
+- ⬆️ 晋升 ztha-GYCK（候补连续成功 88 天）
 
 | 池 | 源 | 类型 | 连续失败 | 连续成功 | 最近成功 | 备注 |
 |---|---|---|---|---|---|---|
-| active | Guovin-iptv | live | 0 | 87 | 2026-12-25 | {'channels': 610, 'error': None} |
+| active | Guovin-iptv | live | 0 | 88 | 2026-12-26 | {'channels': 610, 'error': None} |
 | active | IPTV 默认源 | live | 0 | 1 | 2026-12-14 | {'channels': 610, 'error': None} |
 | active | iyouhun | live | 0 | 1 | 2026-12-15 | {'channels': 1273, 'error': None} |
-| active | myIPTV IPv4 | live | 0 | 12 | 2026-12-25 | {'channels': 1161, 'error': None} |
-| active | suxuang-iptv | live | 0 | 87 | 2026-12-25 | {'channels': 1161, 'error': None} |
-| active | vbskycn-iptv4 | live | 0 | 87 | 2026-12-25 | {'channels': 317, 'error': None} |
+| active | myIPTV IPv4 | live | 0 | 13 | 2026-12-26 | {'channels': 1161, 'error': None} |
+| active | suxuang-iptv | live | 0 | 88 | 2026-12-26 | {'channels': 1161, 'error': None} |
+| active | vbskycn-iptv4 | live | 0 | 88 | 2026-12-26 | {'channels': 308, 'error': None} |
 | active | yyyr-otz | live | 0 | 1 | 2026-12-15 | {'channels': 82, 'error': None} |
-| active | ztha-GYCK | vod | 0 | 87 | 2026-12-25 | {'site_total': 48, 'site_ok': None, 'error': None} |
-| active | 游魂直播源 | live | 0 | 12 | 2026-12-25 | {'channels': 1280, 'error': None} |
-| active | 潇潇雨萌 | live | 0 | 10 | 2026-12-25 | {'channels': 2796, 'error': None} |
-| attic | hgyx | vod | 87 | 0 | 从未 | parse:JSONDecodeError |
-| attic | liucn-m | vod | 87 | 0 | 从未 | parse:JSONDecodeError |
-| attic | meowtv | vod | 87 | 0 | 从未 | URLError |
-| attic | vbskycn-iptv6 | live | 87 | 0 | 从未 | too_few_channels |
-| attic | xhztv-4k | vod | 87 | 0 | 从未 | parse:JSONDecodeError |
-| attic | 云星日记 | vod | 85 | 0 | 从未 | UnicodeEncodeError |
-| attic | 俊佬-xh | vod | 85 | 0 | 从未 | URLError |
-| attic | 巧技-qiaoji8 | vod | 87 | 0 | 从未 | URLError |
-| attic | 神器 | vod | 85 | 0 | 从未 | URLError |
-| attic | 肥猫 | vod | 85 | 0 | 从未 | UnicodeEncodeError |
-| attic | 肥猫系-fmys | vod | 87 | 0 | 从未 | HTTPError |
-| attic | 荷城茶秀 | vod | 85 | 0 | 从未 | UnicodeEncodeError |
-| bench | FreeTV | live | 0 | 11 | 2026-12-25 | {'channels': 140, 'error': None} |
-| bench | IPTV IPv4 | live | 0 | 12 | 2026-12-25 | {'channels': 211, 'error': None} |
-| bench | OK影视-box | vod | 87 | 0 | 从未 | alive_ratio=0.00 |
-| bench | OK影视-fun | vod | 87 | 0 | 从未 | alive_ratio=0.17 |
-| bench | OK影视-jsm | vod | 87 | 0 | 从未 | alive_ratio=0.00 |
-| bench | OK影视-wv | vod | 10 | 0 | 2026-12-15 | jar_unreachable_or_empty |
-| bench | iptv-org-cn | live | 0 | 87 | 2026-12-25 | {'channels': 165, 'error': None} |
-| bench | szyyds-x | vod | 87 | 0 | 从未 | alive_ratio=0.17 |
-| bench | vbskycn-txt | live | 0 | 87 | 2026-12-25 | {'channels': 316, 'error': None} |
+| active | ztha-GYCK | vod | 0 | 88 | 2026-12-26 | {'site_total': 48, 'site_ok': None, 'error': None} |
+| active | 游魂直播源 | live | 0 | 13 | 2026-12-26 | {'channels': 1274, 'error': None} |
+| active | 潇潇雨萌 | live | 0 | 11 | 2026-12-26 | {'channels': 2824, 'error': None} |
+| attic | hgyx | vod | 88 | 0 | 从未 | parse:JSONDecodeError |
+| attic | liucn-m | vod | 88 | 0 | 从未 | parse:JSONDecodeError |
+| attic | meowtv | vod | 88 | 0 | 从未 | URLError |
+| attic | vbskycn-iptv6 | live | 88 | 0 | 从未 | too_few_channels |
+| attic | xhztv-4k | vod | 88 | 0 | 从未 | parse:JSONDecodeError |
+| attic | 云星日记 | vod | 86 | 0 | 从未 | UnicodeEncodeError |
+| attic | 俊佬-xh | vod | 86 | 0 | 从未 | URLError |
+| attic | 巧技-qiaoji8 | vod | 88 | 0 | 从未 | URLError |
+| attic | 神器 | vod | 86 | 0 | 从未 | URLError |
+| attic | 肥猫 | vod | 86 | 0 | 从未 | UnicodeEncodeError |
+| attic | 肥猫系-fmys | vod | 88 | 0 | 从未 | HTTPError |
+| attic | 荷城茶秀 | vod | 86 | 0 | 从未 | UnicodeEncodeError |
+| bench | FreeTV | live | 0 | 12 | 2026-12-26 | {'channels': 130, 'error': None} |
+| bench | IPTV IPv4 | live | 0 | 13 | 2026-12-26 | {'channels': 211, 'error': None} |
+| bench | OK影视-box | vod | 88 | 0 | 从未 | alive_ratio=0.00 |
+| bench | OK影视-fun | vod | 88 | 0 | 从未 | alive_ratio=0.17 |
+| bench | OK影视-jsm | vod | 88 | 0 | 从未 | alive_ratio=0.00 |
+| bench | OK影视-wv | vod | 11 | 0 | 2026-12-15 | jar_unreachable_or_empty |
+| bench | iptv-org-cn | live | 0 | 88 | 2026-12-26 | {'channels': 164, 'error': None} |
+| bench | szyyds-x | vod | 88 | 0 | 从未 | alive_ratio=0.17 |
+| bench | vbskycn-txt | live | 0 | 88 | 2026-12-26 | {'channels': 307, 'error': None} |
 | bench | yyyr-otz-央卫视 | live | 0 | 1 | 2026-12-15 | {'channels': 82, 'error': None} |
-| bench | yyyr-央卫视 | live | 0 | 11 | 2026-12-25 | {'channels': 78, 'error': None} |
-| bench | 俊佬-top98 | vod | 65 | 0 | 2026-10-21 | URLError |
+| bench | yyyr-央卫视 | live | 0 | 12 | 2026-12-26 | {'channels': 83, 'error': None} |
+| bench | 俊佬-top98 | vod | 66 | 0 | 2026-10-21 | URLError |
