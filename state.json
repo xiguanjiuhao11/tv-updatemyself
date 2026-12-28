@@ -2,71 +2,71 @@
  "OK影视-box": {
   "pool": "bench",
   "kind": "vod",
-  "fail_streak": 89,
+  "fail_streak": 90,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
-  "latency_ms": 106,
+  "last_probe": "2026-12-28",
+  "latency_ms": 154,
   "last_detail": "alive_ratio=0.00"
  },
  "OK影视-fun": {
   "pool": "bench",
   "kind": "vod",
-  "fail_streak": 89,
+  "fail_streak": 90,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
-  "latency_ms": 122,
+  "last_probe": "2026-12-28",
+  "latency_ms": 141,
   "last_detail": "alive_ratio=0.17"
  },
  "OK影视-jsm": {
   "pool": "bench",
   "kind": "vod",
-  "fail_streak": 89,
+  "fail_streak": 90,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
-  "latency_ms": 295,
+  "last_probe": "2026-12-28",
+  "latency_ms": 182,
   "last_detail": "alive_ratio=0.00"
  },
  "OK影视-wv": {
   "pool": "bench",
   "kind": "vod",
-  "fail_streak": 12,
+  "fail_streak": 13,
   "ok_streak": 0,
   "last_ok": "2026-12-15",
-  "last_probe": "2026-12-27",
-  "latency_ms": 134,
+  "last_probe": "2026-12-28",
+  "latency_ms": 140,
   "last_detail": "jar_unreachable_or_empty"
  },
  "俊佬-top98": {
   "pool": "bench",
   "kind": "vod",
-  "fail_streak": 67,
+  "fail_streak": 68,
   "ok_streak": 0,
   "last_ok": "2026-10-21",
-  "last_probe": "2026-12-27",
-  "latency_ms": 980,
+  "last_probe": "2026-12-28",
+  "latency_ms": 756,
   "last_detail": "jar_unreachable_or_empty"
  },
  "szyyds-x": {
   "pool": "bench",
   "kind": "vod",
-  "fail_streak": 89,
+  "fail_streak": 90,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
-  "latency_ms": 1357,
+  "last_probe": "2026-12-28",
+  "latency_ms": 877,
   "last_detail": "alive_ratio=0.17"
  },
  "Guovin-iptv": {
   "pool": "active",
   "kind": "live",
   "fail_streak": 0,
-  "ok_streak": 89,
-  "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 124,
+  "ok_streak": 90,
+  "last_ok": "2026-12-28",
+  "last_probe": "2026-12-28",
+  "latency_ms": 131,
   "last_detail": {
    "channels": 610,
    "error": null
@@ -76,10 +76,10 @@
   "pool": "active",
   "kind": "live",
   "fail_streak": 0,
-  "ok_streak": 89,
-  "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 164,
+  "ok_streak": 90,
+  "last_ok": "2026-12-28",
+  "last_probe": "2026-12-28",
+  "latency_ms": 134,
   "last_detail": {
    "channels": 1161,
    "error": null
@@ -89,83 +89,83 @@
   "pool": "active",
   "kind": "live",
   "fail_streak": 0,
-  "ok_streak": 89,
-  "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 106,
+  "ok_streak": 90,
+  "last_ok": "2026-12-28",
+  "last_probe": "2026-12-28",
+  "latency_ms": 135,
   "last_detail": {
-   "channels": 303,
+   "channels": 304,
    "error": null
   }
  },
  "巧技-qiaoji8": {
   "pool": "attic",
   "kind": "vod",
-  "fail_streak": 89,
+  "fail_streak": 90,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
+  "last_probe": "2026-12-28",
   "latency_ms": "URLError",
   "last_detail": "URLError"
  },
  "肥猫系-fmys": {
   "pool": "attic",
   "kind": "vod",
-  "fail_streak": 89,
+  "fail_streak": 90,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
+  "last_probe": "2026-12-28",
   "latency_ms": "HTTPError",
   "last_detail": "HTTPError"
  },
  "meowtv": {
   "pool": "attic",
   "kind": "vod",
-  "fail_streak": 89,
+  "fail_streak": 90,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
+  "last_probe": "2026-12-28",
   "latency_ms": "URLError",
   "last_detail": "URLError"
  },
  "hgyx": {
   "pool": "attic",
   "kind": "vod",
-  "fail_streak": 89,
+  "fail_streak": 90,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
-  "latency_ms": 362,
+  "last_probe": "2026-12-28",
+  "latency_ms": 313,
   "last_detail": "parse:JSONDecodeError"
  },
  "xhztv-4k": {
   "pool": "attic",
   "kind": "vod",
-  "fail_streak": 89,
+  "fail_streak": 90,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
-  "latency_ms": 237,
+  "last_probe": "2026-12-28",
+  "latency_ms": 153,
   "last_detail": "parse:JSONDecodeError"
  },
  "liucn-m": {
   "pool": "attic",
   "kind": "vod",
-  "fail_streak": 89,
+  "fail_streak": 90,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
-  "latency_ms": 239,
+  "last_probe": "2026-12-28",
+  "latency_ms": 361,
   "last_detail": "parse:JSONDecodeError"
  },
  "ztha-GYCK": {
   "pool": "active",
   "kind": "vod",
   "fail_streak": 0,
-  "ok_streak": 89,
-  "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 1489,
+  "ok_streak": 90,
+  "last_ok": "2026-12-28",
+  "last_probe": "2026-12-28",
+  "latency_ms": 1025,
   "last_detail": {
    "site_total": 48,
    "site_ok": null,
@@ -175,23 +175,23 @@
  "vbskycn-iptv6": {
   "pool": "attic",
   "kind": "live",
-  "fail_streak": 89,
+  "fail_streak": 90,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
-  "latency_ms": 135,
+  "last_probe": "2026-12-28",
+  "latency_ms": 106,
   "last_detail": "too_few_channels"
  },
  "vbskycn-txt": {
   "pool": "bench",
   "kind": "live",
   "fail_streak": 0,
-  "ok_streak": 89,
-  "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 103,
+  "ok_streak": 90,
+  "last_ok": "2026-12-28",
+  "last_probe": "2026-12-28",
+  "latency_ms": 104,
   "last_detail": {
-   "channels": 302,
+   "channels": 303,
    "error": null
   }
  },
@@ -199,12 +199,12 @@
   "pool": "bench",
   "kind": "live",
   "fail_streak": 0,
-  "ok_streak": 89,
-  "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 113,
+  "ok_streak": 90,
+  "last_ok": "2026-12-28",
+  "last_probe": "2026-12-28",
+  "latency_ms": 78,
   "last_detail": {
-   "channels": 164,
+   "channels": 165,
    "error": null
   }
  },
@@ -388,15 +388,15 @@
   "🧲新6V┃磁力": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 87,
-   "last_ok": "2026-12-27",
+   "ok_streak": 88,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 3,
     "api": "csp_SixVGuard",
     "ext": "https://www.xb6v.com/"
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 1450
+   "last_probe": "2026-12-28",
+   "latency_ms": 1222
   },
   "🦉咕咕┃动漫": {
    "pool": "active",
@@ -502,28 +502,28 @@
   "🐯虎牙┃直播": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 87,
-   "last_ok": "2026-12-27",
+   "ok_streak": 88,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 3,
     "api": "https://cdn.jsdelivr.net/npm/wkc0001-tvbox@latest/drpy/drpy2.min.js",
     "ext": "https://cdn.jsdelivr.net/npm/wkc0001-tvbox@latest/drpy/huya.js"
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 474
+   "last_probe": "2026-12-28",
+   "latency_ms": 380
   },
   "🐟斗鱼┃直播": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 87,
-   "last_ok": "2026-12-27",
+   "ok_streak": 88,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 3,
     "api": "https://cdn.jsdelivr.net/npm/wkc0001-tvbox@latest/drpy/drpy2.min.js",
     "ext": "https://cdn.jsdelivr.net/npm/wkc0001-tvbox@latest/drpy/douyu.js"
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 552
+   "last_probe": "2026-12-28",
+   "latency_ms": 352
   },
   "🅱哔哔演唱会┃弹幕": {
    "pool": "active",
@@ -541,15 +541,15 @@
   "📚儿童┃启蒙": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 87,
-   "last_ok": "2026-12-27",
+   "ok_streak": 88,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 3,
     "api": "https://cdn.jsdelivr.net/npm/wkc0001-tvbox@latest/drpy/drpy2.min.js",
     "ext": "https://cdn.jsdelivr.net/npm/wkc0001-tvbox@latest/drpy/tuxiaobei.js"
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 448
+   "last_probe": "2026-12-28",
+   "latency_ms": 396
   },
   "📚少儿┃教育": {
    "pool": "active",
@@ -605,42 +605,42 @@
   },
   "闪电资源(切)": {
    "pool": "active",
-   "fail_streak": 1,
-   "ok_streak": 0,
-   "last_ok": "2026-12-26",
+   "fail_streak": 0,
+   "ok_streak": 1,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://sdzyapi.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 281
+   "last_probe": "2026-12-28",
+   "latency_ms": 370
   },
   "影视 | 建安": {
    "pool": "bench",
-   "fail_streak": 0,
-   "ok_streak": 1,
+   "fail_streak": 1,
+   "ok_streak": 0,
    "last_ok": "2026-12-27",
    "site": {
     "type": 1,
     "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
     "ext": null
    },
-   "last_probe": "2026-12-27",
+   "last_probe": "2026-12-28",
    "latency_ms": 1193
   },
   "新浪资源(切)": {
-   "pool": "bench",
+   "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 1,
-   "last_ok": "2026-12-27",
+   "ok_streak": 2,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 167
+   "last_probe": "2026-12-28",
+   "latency_ms": 476
   },
   "火速 | 采集": {
    "pool": "active",
@@ -658,28 +658,28 @@
   "影视 | 天涯": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 9,
-   "last_ok": "2026-12-27",
+   "ok_streak": 10,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://tyyszy.com/api.php/provide/vod",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 241
+   "last_probe": "2026-12-28",
+   "latency_ms": 289
   },
   "影视 | 极速[直连]": {
-   "pool": "bench",
+   "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 1,
-   "last_ok": "2026-12-27",
+   "ok_streak": 2,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 379
+   "last_probe": "2026-12-28",
+   "latency_ms": 287
   },
   "玉兔 | 采集": {
    "pool": "active",
@@ -695,30 +695,30 @@
    "latency_ms": 1294
   },
   "光速资源(切)": {
-   "pool": "bench",
+   "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 1,
-   "last_ok": "2026-12-27",
+   "ok_streak": 2,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://api.guangsuapi.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 198
+   "last_probe": "2026-12-28",
+   "latency_ms": 161
   },
   "红牛资源(切)": {
-   "pool": "bench",
+   "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 1,
-   "last_ok": "2026-12-27",
+   "ok_streak": 2,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 156
+   "last_probe": "2026-12-28",
+   "latency_ms": 188
   },
   "乐播 | 采集": {
    "pool": "active",
@@ -736,15 +736,15 @@
   "360 | 采集": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 1,
-   "last_ok": "2026-12-27",
+   "ok_streak": 2,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://360zy.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 1562
+   "last_probe": "2026-12-28",
+   "latency_ms": 2729
   },
   "滴滴 | 采集": {
    "pool": "active",
@@ -762,28 +762,28 @@
   "索尼 | 采集 ": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 9,
-   "last_ok": "2026-12-27",
+   "ok_streak": 10,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://suoniapi.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 124
+   "last_probe": "2026-12-28",
+   "latency_ms": 117
   },
   "非凡 | 采集": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 1,
-   "last_ok": "2026-12-27",
+   "ok_streak": 2,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 945
+   "last_probe": "2026-12-28",
+   "latency_ms": 785
   },
   "大地 | 采集": {
    "pool": "active",
@@ -801,28 +801,28 @@
   "暴風 | 采集": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 5,
-   "last_ok": "2026-12-27",
+   "ok_streak": 6,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://bfzyapi.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 795
+   "last_probe": "2026-12-28",
+   "latency_ms": 619
   },
   "无尽 | 采集": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 3,
-   "last_ok": "2026-12-27",
+   "ok_streak": 4,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://api.wujinapi.net/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 327
+   "last_probe": "2026-12-28",
+   "latency_ms": 253
   },
   "辣椒 | 采集": {
    "pool": "active",
@@ -839,72 +839,72 @@
   },
   "天堂 | 采集": {
    "pool": "active",
-   "fail_streak": 0,
-   "ok_streak": 2,
+   "fail_streak": 1,
+   "ok_streak": 0,
    "last_ok": "2026-12-27",
    "site": {
     "type": 1,
     "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
+   "last_probe": "2026-12-28",
    "latency_ms": 373
   },
   "百度": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 9,
-   "last_ok": "2026-12-27",
+   "ok_streak": 10,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 432
+   "last_probe": "2026-12-28",
+   "latency_ms": 248
   },
   "量子 | 采集": {
    "pool": "bench",
-   "fail_streak": 0,
-   "ok_streak": 1,
+   "fail_streak": 1,
+   "ok_streak": 0,
    "last_ok": "2026-12-27",
    "site": {
     "type": 1,
     "api": "https://cj.lziapi.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
+   "last_probe": "2026-12-28",
    "latency_ms": 1049
   },
   "艾旦 | 采集": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 4,
-   "last_ok": "2026-12-27",
+   "ok_streak": 5,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://www.lovedan.net/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 959
+   "last_probe": "2026-12-28",
+   "latency_ms": 547
   },
   "金鹰 | 采集": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 1,
-   "last_ok": "2026-12-27",
+   "ok_streak": 2,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://jyzyapi.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 167
+   "last_probe": "2026-12-28",
+   "latency_ms": 108
   },
   "茅台 | 采集": {
    "pool": "attic",
-   "fail_streak": 50,
+   "fail_streak": 51,
    "ok_streak": 0,
    "last_ok": "2026-11-07",
    "site": {
@@ -912,12 +912,12 @@
     "api": "https://mtzy.me/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
+   "last_probe": "2026-12-28",
    "latency_ms": 1614
   },
   "豆瓣 | 采集": {
    "pool": "attic",
-   "fail_streak": 59,
+   "fail_streak": 60,
    "ok_streak": 0,
    "last_ok": "2026-10-29",
    "site": {
@@ -925,51 +925,51 @@
     "api": "https://dbzy.tv/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
+   "last_probe": "2026-12-28",
    "latency_ms": 1263
   },
   "牛牛 | 采集": {
    "pool": "active",
-   "fail_streak": 1,
-   "ok_streak": 0,
-   "last_ok": "2026-12-26",
+   "fail_streak": 0,
+   "ok_streak": 1,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://api.niuniuzy.me/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 409
+   "last_probe": "2026-12-28",
+   "latency_ms": 237
   },
   "最大 | 采集": {
    "pool": "active",
-   "fail_streak": 1,
-   "ok_streak": 0,
-   "last_ok": "2026-12-26",
+   "fail_streak": 0,
+   "ok_streak": 1,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://zuidazy.me/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 189
+   "last_probe": "2026-12-28",
+   "latency_ms": 153
   },
   "魔都 | 采集": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 11,
-   "last_ok": "2026-12-27",
+   "ok_streak": 12,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://www.mdzyapi.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 579
+   "last_probe": "2026-12-28",
+   "latency_ms": 332
   },
   "飘零 | 采集": {
    "pool": "attic",
-   "fail_streak": 86,
+   "fail_streak": 87,
    "ok_streak": 0,
    "last_ok": null,
    "site": {
@@ -977,108 +977,108 @@
     "api": "https://p2100.net/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27"
+   "last_probe": "2026-12-28"
   },
   "豪华 | 采集": {
-   "pool": "bench",
+   "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 1,
-   "last_ok": "2026-12-27",
+   "ok_streak": 2,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://haohuazy.com/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 942
+   "last_probe": "2026-12-28",
+   "latency_ms": 451
   },
   "爱奇艺 | 采集": {
    "pool": "bench",
-   "fail_streak": 2,
-   "ok_streak": 0,
-   "last_ok": "2026-12-25",
+   "fail_streak": 0,
+   "ok_streak": 1,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://iqiyizyapi.com/api.php/provide/vod",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 1109
+   "last_probe": "2026-12-28",
+   "latency_ms": 3293
   },
   "虎牙 | 采集": {
    "pool": "active",
    "fail_streak": 0,
-   "ok_streak": 20,
-   "last_ok": "2026-12-27",
+   "ok_streak": 21,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://huyazy.net/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 656
+   "last_probe": "2026-12-28",
+   "latency_ms": 223
   },
   "鸭鸭 | 采集": {
    "pool": "active",
-   "fail_streak": 1,
-   "ok_streak": 0,
-   "last_ok": "2026-12-26",
+   "fail_streak": 0,
+   "ok_streak": 1,
+   "last_ok": "2026-12-28",
    "site": {
     "type": 1,
     "api": "https://cj.yayazy.net/api.php/provide/vod/",
     "ext": null
    },
-   "last_probe": "2026-12-27",
-   "latency_ms": 204
+   "last_probe": "2026-12-28",
+   "latency_ms": 254
   }
  },
  "肥猫": {
   "pool": "attic",
   "kind": "vod",
-  "fail_streak": 87,
+  "fail_streak": 88,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
+  "last_probe": "2026-12-28",
   "latency_ms": "UnicodeEncodeError",
   "last_detail": "UnicodeEncodeError"
  },
  "荷城茶秀": {
   "pool": "attic",
   "kind": "vod",
-  "fail_streak": 87,
+  "fail_streak": 88,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
+  "last_probe": "2026-12-28",
   "latency_ms": "UnicodeEncodeError",
   "last_detail": "UnicodeEncodeError"
  },
  "神器": {
   "pool": "attic",
   "kind": "vod",
-  "fail_streak": 87,
+  "fail_streak": 88,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
+  "last_probe": "2026-12-28",
   "latency_ms": "URLError",
   "last_detail": "URLError"
  },
  "云星日记": {
   "pool": "attic",
   "kind": "vod",
-  "fail_streak": 87,
+  "fail_streak": 88,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
+  "last_probe": "2026-12-28",
   "latency_ms": "UnicodeEncodeError",
   "last_detail": "UnicodeEncodeError"
  },
  "俊佬-xh": {
   "pool": "attic",
   "kind": "vod",
-  "fail_streak": 87,
+  "fail_streak": 88,
   "ok_streak": 0,
   "last_ok": null,
-  "last_probe": "2026-12-27",
+  "last_probe": "2026-12-28",
   "latency_ms": "HTTPError",
   "last_detail": "HTTPError"
  },
@@ -1099,12 +1099,12 @@
   "pool": "active",
   "kind": "live",
   "fail_streak": 0,
-  "ok_streak": 14,
-  "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 8117,
+  "ok_streak": 15,
+  "last_ok": "2026-12-28",
+  "last_probe": "2026-12-28",
+  "latency_ms": 2611,
   "last_detail": {
-   "channels": 1276,
+   "channels": 1275,
    "error": null
   }
  },
@@ -1112,10 +1112,10 @@
   "pool": "bench",
   "kind": "live",
   "fail_streak": 0,
-  "ok_streak": 14,
-  "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 147,
+  "ok_streak": 15,
+  "last_ok": "2026-12-28",
+  "last_probe": "2026-12-28",
+  "latency_ms": 100,
   "last_detail": {
    "channels": 211,
    "error": null
@@ -1125,10 +1125,10 @@
   "pool": "active",
   "kind": "live",
   "fail_streak": 0,
-  "ok_streak": 14,
-  "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 167,
+  "ok_streak": 15,
+  "last_ok": "2026-12-28",
+  "last_probe": "2026-12-28",
+  "latency_ms": 94,
   "last_detail": {
    "channels": 1161,
    "error": null
@@ -1177,12 +1177,12 @@
   "pool": "bench",
   "kind": "live",
   "fail_streak": 0,
-  "ok_streak": 13,
-  "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 315,
+  "ok_streak": 14,
+  "last_ok": "2026-12-28",
+  "last_probe": "2026-12-28",
+  "latency_ms": 335,
   "last_detail": {
-   "channels": 136,
+   "channels": 73,
    "error": null
   }
  },
@@ -1190,26 +1190,23 @@
   "pool": "bench",
   "kind": "live",
   "fail_streak": 0,
-  "ok_streak": 13,
-  "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 222,
+  "ok_streak": 14,
+  "last_ok": "2026-12-28",
+  "last_probe": "2026-12-28",
+  "latency_ms": 248,
   "last_detail": {
-   "channels": 82,
+   "channels": 79,
    "error": null
   }
  },
  "潇潇雨萌": {
   "pool": "active",
   "kind": "live",
-  "fail_streak": 0,
-  "ok_streak": 12,
+  "fail_streak": 1,
+  "ok_streak": 0,
   "last_ok": "2026-12-27",
-  "last_probe": "2026-12-27",
-  "latency_ms": 923,
-  "last_detail": {
-   "channels": 2824,
-   "error": null
-  }
+  "last_probe": "2026-12-28",
+  "latency_ms": "URLError",
+  "last_detail": "URLError"
  }
 }
